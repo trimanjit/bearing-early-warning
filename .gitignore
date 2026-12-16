@@ -1,0 +1,9 @@
+# Raw IMS data is several GB: download it from NASA instead of committing it
+2nd_test/
+1st_test/
+3rd_test/
+*.rar
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
